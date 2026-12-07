@@ -6,6 +6,9 @@ fun funC(){
 fun funA(){
     println("A")
 }
+fun funB(){
+    println("B")
+}
 fun main() {
     funA()
     funC()
